@@ -1,4 +1,5 @@
 ## MongoDB settings
+
 ### Connecting to database
 mongo localhost:(port)
 
@@ -14,6 +15,7 @@ db.createUser({user: "admin", pwd: "adminpassword", roles: [ "dbAdmin", "readWri
 mongod --install --serviceName MongoDB --serviceDisplayName MongoDB --dbpath C:\gsdev\db\data --logpath C:\gsdev\db\log\mongod.log
 
 ## Pedigree Management System settings
+
 ### Configuring DB name and account in war file
 Decompress war file
 edit WEB-INF\spring\appServlet\mongo-config.xml
@@ -21,4 +23,21 @@ edit WEB-INF\spring\appServlet\mongo-config.xml
 Compress war file and locate the file into [tomcat-folder]/webapps
 
 ## Tomcat settings
-### Configuring DB name and account in war file
+
+### Pre-requisite
+PKI certificate file and private key file, integrating the files into keystore.p12, locating the keystore file into [tomcat-folder]/keys
+
+### Configuring [tomcat-folder]/conf/server.xml
+
+<Connector port="8080" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443" />
+
+<Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"
+               maxThreads="150" SSLEnabled="true" scheme="https" secure="true"
+               clientAuth="want" sslProtocol="TLS"
+               keystoreFile="${catalina.home}/keys/keystore.p12" 
+               keystorePass="password"
+               keystoreType="pkcs12"
+               acceptAnyCert="true"
+               />
