@@ -28,8 +28,7 @@ Compress war file and locate the file into [tomcat-folder]/webapps
 PKI certificate file and private key file, integrating the files into keystore.p12, locating the keystore file into [tomcat-folder]/keys
 
 ### Configuring [tomcat-folder]/conf/server.xml
-
-<Connector port="8080" protocol="HTTP/1.1"
+`<Connector port="8080" protocol="HTTP/1.1"
                connectionTimeout="20000"
                redirectPort="8443" />
 
@@ -40,4 +39,4 @@ PKI certificate file and private key file, integrating the files into keystore.p
                keystorePass="password"
                keystoreType="pkcs12"
                acceptAnyCert="true"
-               />
+               />`
