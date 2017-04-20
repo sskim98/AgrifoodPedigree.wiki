@@ -1,10 +1,10 @@
 Environment
 
-Java 1.8 - JAVA SE
-Tomcat 8 - Tomcat
-Springframework 4 - Springframework
-MongoDB 3.2 - MongoDB
-Setting up Maven Project
+- Java 1.8 - JAVA SE
+- Tomcat 8 - Tomcat
+- Springframework 4 - Springframework
+- MongoDB 3.2 - MongoDB
+- Setting up Maven Project
 
 Install Tomcat, MongoDB
 
