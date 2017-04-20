@@ -7,7 +7,7 @@
 ### Pre-requisite
 Install Tomcat, MongoDB
 Download 'pms.war' from https://github.com/sskim98/AgrifoodPedigree
-Locate 'epcis.war' into [tomcat-folder]/webapps
+Locate 'pms.war' into [tomcat-folder]/webapps
 
 ### Run PedigreeManagementSystem
 Run MongoDB
