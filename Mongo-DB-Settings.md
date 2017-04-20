@@ -14,6 +14,7 @@ db.createUser({user: "admin", pwd: "adminpassword", roles: [ "dbAdmin", "readWri
 ### creating windows service
 mongod --install --serviceName MongoDB --serviceDisplayName MongoDB --dbpath C:\gsdev\db\data --logpath C:\gsdev\db\log\mongod.log
 
+
 ## Pedigree Management System settings
 
 ### Configuring DB name and account in war file
