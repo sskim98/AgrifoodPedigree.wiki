@@ -1,8 +1,8 @@
 ### Environment
-Java 1.8 - JAVA SE
-Tomcat 8 - Tomcat
-Springframework 4 - Springframework
-MongoDB 3.2.x - MongoDB
+- Java 1.8 - JAVA SE
+- Tomcat 8 - Tomcat
+- Springframework 4 - Springframework
+- MongoDB 3.2.7 - MongoDB
 
 ### Pre-requisite
 Install Tomcat, MongoDB
@@ -11,5 +11,5 @@ Locate 'epcis.war' into [tomcat-folder]/webapps
 
 ### Run PedigreeManagementSystem
 Run MongoDB
-For distributed setting, please see 'Settings'
+For distributed setting, please see 'Mongo DB Settings'
 Run Tomcat server
