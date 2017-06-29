@@ -8,45 +8,46 @@ C:\Program Files\MongoDB\ ... \mongod.exe -f C:\mongodb\mongod.cfg -install
 
 ### Setting up MongoDB configuration file
 -------------------------------------
-systemLog:
-    destination: file
-    path: c:\mongodb\log\mongod.log
-storage:
-    dbPath: c:\mongodb\data
-net:
-  bindIp: 127.0.0.1
-  port: (port)
+    systemLog:
+      destination: file
+      path: c:\mongodb\log\mongod.log
+    storage:
+      dbPath: c:\mongodb\data
+    net:
+      bindIp: 127.0.0.1
+      port: 27117
 --------------------------------------
 
 ### Configuring MongoDB authentication
-> C:\Program Files\MongoDB\ ... \mongo.exe 127.0.0.1:(port)
-> use admin
-> db.createUser({user: "(managername)", pwd:"(managerpwd)", roles: ["userAdminAnyDatabase", "dbAdminAnyDatabase", "readWriteAnyDatabase"]})
-> exit
+    > C:\Program Files\MongoDB\ ... \mongo.exe 127.0.0.1:(port)   
+    > use admin   
+    > db.createUser({user: "(managername)", pwd:"(managerpwd)", roles: ["userAdminAnyDatabase", "dbAdminAnyDatabase", "readWriteAnyDatabase"]})
+    > exit
 
 ### Enabling authentication option
-Appending options to MongoDB configuration file like below:
-security:
-  authorization: enabled
+Appending options to MongoDB configuration file like below:    
+
+        security:    
+          authorization: enabled    
 
 ### Connecting to database and creating user
-> mongo localhost:(port)
-> use admin
-> db.auth("(managername)", "(managerpwd)")
-> use PedigreeSystem
-> db.createUser({user: "(username)", pwd: "(userpwd)", roles: ["dbAdmin", "readWrite"]})
-> exit
+    > mongo localhost:(port)
+    > use admin
+    > db.auth("(managername)", "(managerpwd)")
+    > use PedigreeSystem
+    > db.createUser({user: "(username)", pwd: "(userpwd)", roles: ["dbAdmin", "readWrite"]})
+    > exit
 
 ### configuring administrator account
-use admin
-db.createUser( { user: "manager", pwd: "managerpassword", roles: ["userAdminAnyDatabase"] } )
+    > use admin
+    > db.createUser( { user: "manager", pwd: "managerpassword", roles: ["userAdminAnyDatabase"] } )
 
 ### creating pedigree database and user account
-use PedigreeSystem
-db.createUser({user: "admin", pwd: "adminpassword", roles: [ "dbAdmin", "readWrite"]})
+    > use PedigreeSystem
+    > db.createUser({user: "admin", pwd: "adminpassword", roles: [ "dbAdmin", "readWrite"]})
 
 ### creating windows service
-mongod --install --serviceName MongoDB --serviceDisplayName MongoDB --dbpath C:\gsdev\db\data --logpath C:\gsdev\db\log\mongod.log
+    > mongod --install --serviceName MongoDB --serviceDisplayName MongoDB --dbpath C:\gsdev\db\data --logpath C:\gsdev\db\log\mongod.log
 
 
 ## Pedigree Management System settings
