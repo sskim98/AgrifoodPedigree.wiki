@@ -1,10 +1,10 @@
 ## MongoDB settings
 
 ### Running MongoDB
-C:\Program Files\MongoDB\ ... \mongod.exe --dbpath C:\mongodb\data
+    C:\Program Files\MongoDB\ ... \bin> mongod.exe --dbpath C:\mongodb\data
 
 ### Running MongoDB as a windows service
-C:\Program Files\MongoDB\ ... \mongod.exe -f C:\mongodb\mongod.cfg -install
+    C:\Program Files\MongoDB\ ... \bin> mongod.exe -f C:\mongodb\mongod.cfg -install
 
 ### Setting up MongoDB configuration file
 -------------------------------------
@@ -19,10 +19,11 @@ C:\Program Files\MongoDB\ ... \mongod.exe -f C:\mongodb\mongod.cfg -install
 --------------------------------------
 
 ### Configuring MongoDB authentication (for example, mongoDB admin ID:mongoDBAdmin, mongoDB admin password:mongoAdminPasswd)
-    > C:\Program Files\MongoDB\ ... \mongo.exe 127.0.0.1:27117   
+    C:\Program Files\MongoDB\ ... \bin> mongo.exe 127.0.0.1:27117   
     > use admin   
     > db.createUser({user: "mongoDBAdmin", pwd:"mongoAdminPasswd", roles: ["userAdminAnyDatabase", "dbAdminAnyDatabase", "readWriteAnyDatabase"]})
     > exit
+    C:\Program Files\MongoDB\ ... \bin>
 
 ### Enabling authentication option
 Appending options to MongoDB configuration file like below:    
@@ -31,12 +32,13 @@ Appending options to MongoDB configuration file like below:
       authorization: enabled    
 
 ### Connecting to database and creating user (for example, pedigree user id: testUser, pedigree user password: testPasswd)
-    > mongo localhost:27117
+    C:\Program Files\MongoDB\ ... \bin> mongo localhost:27117
     > use admin
     > db.auth("mongoDBAdmin", "mongoAdminPasswd")
     > use PedigreeSystem
     > db.createUser({user: "testUser", pwd: "testPasswd", roles: ["dbAdmin", "readWrite"]})
     > exit
+    C:\Program Files\MongoDB\ ... \bin>
 
 ## Pedigree Management System settings
 
