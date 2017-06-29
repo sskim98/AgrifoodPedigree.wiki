@@ -7,7 +7,7 @@ C:\Program Files\MongoDB\ ... \mongod.exe --dbpath C:\mongodb\data
 C:\Program Files\MongoDB\ ... \mongod.exe -f C:\mongodb\mongod.cfg -install
 
 ### Setting up MongoDB configuration file
-=====================================
+-------------------------------------
 systemLog:
     destination: file
     path: c:\mongodb\log\mongod.log
@@ -16,7 +16,7 @@ storage:
 net:
   bindIp: 127.0.0.1
   port: (port)
-=====================================
+--------------------------------------
 
 ### Configuring MongoDB authentication
 > C:\Program Files\MongoDB\ ... \mongo.exe 127.0.0.1:(port)
