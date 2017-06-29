@@ -27,8 +27,8 @@ C:\Program Files\MongoDB\ ... \mongod.exe -f C:\mongodb\mongod.cfg -install
 ### Enabling authentication option
 Appending options to MongoDB configuration file like below:    
 
-        security:    
-          authorization: enabled    
+    security:    
+      authorization: enabled    
 
 ### Connecting to database and creating user
     > mongo localhost:(port)
@@ -37,18 +37,6 @@ Appending options to MongoDB configuration file like below:
     > use PedigreeSystem
     > db.createUser({user: "(username)", pwd: "(userpwd)", roles: ["dbAdmin", "readWrite"]})
     > exit
-
-### configuring administrator account
-    > use admin
-    > db.createUser( { user: "manager", pwd: "managerpassword", roles: ["userAdminAnyDatabase"] } )
-
-### creating pedigree database and user account
-    > use PedigreeSystem
-    > db.createUser({user: "admin", pwd: "adminpassword", roles: [ "dbAdmin", "readWrite"]})
-
-### creating windows service
-    > mongod --install --serviceName MongoDB --serviceDisplayName MongoDB --dbpath C:\gsdev\db\data --logpath C:\gsdev\db\log\mongod.log
-
 
 ## Pedigree Management System settings
 
