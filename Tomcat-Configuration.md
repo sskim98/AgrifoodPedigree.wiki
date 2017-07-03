@@ -1,5 +1,9 @@
 ## Tomcat settings
 
+### Pre-requisite
+* pms.war file 
+* PKI certificate file and private key file, integrating the files into keystore.p12, locating the keystore file into [tomcat-folder]/keys
+
 ### Setting up tomcat-users.xml (for example, Tomcat admin ID:tomcatAdmin, Tomcat admin password:tomcatPasswd)
     <role rolename="manager-script"/>
     <role rolename="manager-gui"/>
@@ -11,9 +15,6 @@
 connecting to http://localhost:(tomcat service port)/manager/html
 Typing tomcat admin ID and password
 Uploading pms.war file
-
-### Pre-requisite
-PKI certificate file and private key file, integrating the files into keystore.p12, locating the keystore file into [tomcat-folder]/keys
 
 ### Configuring [tomcat-folder]/conf/server.xml
 
