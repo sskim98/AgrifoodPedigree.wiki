@@ -11,11 +11,6 @@
     <role rolename="manager-status"/>
     <user username="tomcatAdmin" password="adtomcatPasswdin" roles="manager-gui,manager-status"/>
 
-### Setting up pms.war file
-connecting to http://localhost:(tomcat service port)/manager/html
-Typing tomcat admin ID and password
-Uploading pms.war file
-
 ### Configuring [tomcat-folder]/conf/server.xml
 
     <Connector port="8080" protocol="HTTP/1.1"
@@ -31,10 +26,15 @@ Uploading pms.war file
                acceptAnyCert="true"
                />
 
-## Pedigree Management System settings
+### Setting up pms.war file
+* connecting to http://localhost:(tomcat service port)/manager/html
+* Typing tomcat admin ID and password
+* Uploading pms.war file
 
-### Configuring DB name and account in war file
-Decompress war file
-edit WEB-INF\spring\appServlet\mongo-config.xml
-   <mongo:mongo-client host="127.0.0.1" port="27117" credentials="testUser:testPasswd@PedigreeSystem">
+### Configuring DB name and account in war file (for example, PMS admin ID:pmsAdmin, PMS admin password:pmsPasswd)
+edit webapps\pms\WEB-INF\spring\appServlet\mongo-config.xml
+   <mongo:mongo-client host="127.0.0.1" port="27117" credentials="pmsAdmin:pmsPasswd@PedigreeSystem">
 Compress war file and locate the file into [tomcat-folder]/webapps
+
+
+
