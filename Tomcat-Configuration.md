@@ -33,6 +33,7 @@
 
 ### Configuring DB name and account in war file (for example, PMS admin ID:pmsAdmin, PMS admin password:pmsPasswd)
 edit webapps\pms\WEB-INF\spring\appServlet\mongo-config.xml
+
     <mongo:mongo-client host="127.0.0.1" port="27117" credentials="pmsAdmin:pmsPasswd@PedigreeSystem">
 
 
