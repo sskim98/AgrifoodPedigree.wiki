@@ -31,10 +31,10 @@
 * Typing tomcat admin ID and password
 * Uploading pms.war file
 
-### Configuring DB name and account in war file (for example, PMS admin ID:pmsAdmin, PMS admin password:pmsPasswd)
+### Configuring DB name and account in war file (for example, mongoDB name:PedigreeSystem, mongoDB admin ID:mongoDBAdmin, mongoDB admin password:mongoAdminPasswd)
 edit webapps\pms\WEB-INF\spring\appServlet\mongo-config.xml
 
-    <mongo:mongo-client host="127.0.0.1" port="27117" credentials="pmsAdmin:pmsPasswd@PedigreeSystem">
+    <mongo:mongo-client host="127.0.0.1" port="27117" credentials="mongoDBAdmin:mongoAdminPasswd@PedigreeSystem">
 
 
 
