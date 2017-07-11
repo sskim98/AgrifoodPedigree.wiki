@@ -4,7 +4,7 @@
     C:\Program Files\MongoDB\ ... \bin> mongod.exe --dbpath C:\mongodb\data
 
 ### Running MongoDB as a windows service
-    C:\Program Files\MongoDB\ ... \bin> mongod.exe -f C:\mongodb\mongod.cfg -install
+    sc.exe create MongoDB_EPCIS binPath= "C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe --service --config=\"C:\epcisdb\mongod.cfg\"" DisplayName= "MongoDB_EPCIS" start= "auto"
 
 ### Setting up MongoDB configuration file
 -------------------------------------
