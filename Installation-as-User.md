@@ -1,5 +1,5 @@
 ### Environment
-- Java 1.8 - JAVA SE
+- Java 1.8 - JAVA Runtime Environment
 - Tomcat 8 - Tomcat
 - Springframework 4 - Springframework
 - MongoDB 3.2.7 - MongoDB
